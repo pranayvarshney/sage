@@ -1,0 +1,725 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		67174DE82FC3710D002232BF /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 67174DE72FC3710D002232BF /* WidgetKit.framework */; };
+		67174DEA2FC3710D002232BF /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 67174DE92FC3710D002232BF /* SwiftUI.framework */; };
+		67174DFB2FC3710E002232BF /* RupeeFlowWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 67174DE52FC3710D002232BF /* RupeeFlowWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		674B4A072FC2F56C004A18D7 /* InvestmentTrackerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B4A022FC2F56C004A18D7 /* InvestmentTrackerView.swift */; };
+		674B4A082FC2F56C004A18D7 /* ParseSMSIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B49FA2FC2F56C004A18D7 /* ParseSMSIntent.swift */; };
+		674B4A092FC2F56C004A18D7 /* SMSParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B49FF2FC2F56C004A18D7 /* SMSParser.swift */; };
+		674B4A0A2FC2F56C004A18D7 /* ShortcutsSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B4A032FC2F56C004A18D7 /* ShortcutsSetupView.swift */; };
+		674B4A0B2FC2F56C004A18D7 /* Investment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B49FC2FC2F56C004A18D7 /* Investment.swift */; };
+		674B4A0C2FC2F56C004A18D7 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B4A012FC2F56C004A18D7 /* DashboardView.swift */; };
+		674B4A0D2FC2F56C004A18D7 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B49FD2FC2F56C004A18D7 /* Transaction.swift */; };
+		674B4A0E2FC2F56C004A18D7 /* TransactionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B4A052FC2F56C004A18D7 /* TransactionListView.swift */; };
+		674B4A0F2FC2F56C004A18D7 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B4A042FC2F56C004A18D7 /* Theme.swift */; };
+		674B4A112FC2F579004A18D7 /* RupeeFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674B4A102FC2F579004A18D7 /* RupeeFlowApp.swift */; };
+		674B4A162FC2F589004A18F8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 674B4A152FC2F589004A18F8 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		67174DDC2FC36DB5002232BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 674B49E22FC2F44C004A18D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 674B49E92FC2F44C004A18D7;
+			remoteInfo = RupeeFlow;
+		};
+		67174DF92FC3710E002232BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 674B49E22FC2F44C004A18D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 67174DE42FC3710D002232BF;
+			remoteInfo = RupeeFlowWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		67174E002FC3710E002232BF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				67174DFB2FC3710E002232BF /* RupeeFlowWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		67174DD82FC36DB5002232BF /* RupeeFlowTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RupeeFlowTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		67174DE52FC3710D002232BF /* RupeeFlowWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RupeeFlowWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		67174DE72FC3710D002232BF /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		67174DE92FC3710D002232BF /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		674B49EA2FC2F44C004A18D7 /* RupeeFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RupeeFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		674B49FA2FC2F56C004A18D7 /* ParseSMSIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParseSMSIntent.swift; sourceTree = "<group>"; };
+		674B49FC2FC2F56C004A18D7 /* Investment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Investment.swift; sourceTree = "<group>"; };
+		674B49FD2FC2F56C004A18D7 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		674B49FF2FC2F56C004A18D7 /* SMSParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMSParser.swift; sourceTree = "<group>"; };
+		674B4A012FC2F56C004A18D7 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		674B4A022FC2F56C004A18D7 /* InvestmentTrackerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestmentTrackerView.swift; sourceTree = "<group>"; };
+		674B4A032FC2F56C004A18D7 /* ShortcutsSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutsSetupView.swift; sourceTree = "<group>"; };
+		674B4A042FC2F56C004A18D7 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		674B4A052FC2F56C004A18D7 /* TransactionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionListView.swift; sourceTree = "<group>"; };
+		674B4A102FC2F579004A18D7 /* RupeeFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RupeeFlowApp.swift; sourceTree = "<group>"; };
+		674B4A152FC2F589004A18F8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		67174DFC2FC3710E002232BF /* Exceptions for "RupeeFlowWidget" folder in "RupeeFlowWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 67174DE42FC3710D002232BF /* RupeeFlowWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		67174DD92FC36DB5002232BF /* RupeeFlowTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RupeeFlowTests;
+			sourceTree = "<group>";
+		};
+		67174DEB2FC3710D002232BF /* RupeeFlowWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				67174DFC2FC3710E002232BF /* Exceptions for "RupeeFlowWidget" folder in "RupeeFlowWidgetExtension" target */,
+			);
+			path = RupeeFlowWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		67174DD52FC36DB5002232BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		67174DE22FC3710D002232BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67174DEA2FC3710D002232BF /* SwiftUI.framework in Frameworks */,
+				67174DE82FC3710D002232BF /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		674B49E72FC2F44C004A18D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		67174DE62FC3710D002232BF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				67174DE72FC3710D002232BF /* WidgetKit.framework */,
+				67174DE92FC3710D002232BF /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		674B49E12FC2F44C004A18D7 = {
+			isa = PBXGroup;
+			children = (
+				674B49FB2FC2F56C004A18D7 /* Intents */,
+				674B49FE2FC2F56C004A18D7 /* Models */,
+				674B4A002FC2F56C004A18D7 /* Services */,
+				674B4A062FC2F56C004A18D7 /* Views */,
+				67174DD92FC36DB5002232BF /* RupeeFlowTests */,
+				67174DEB2FC3710D002232BF /* RupeeFlowWidget */,
+				67174DE62FC3710D002232BF /* Frameworks */,
+				674B49EB2FC2F44C004A18D7 /* Products */,
+				674B4A102FC2F579004A18D7 /* RupeeFlowApp.swift */,
+				674B4A152FC2F589004A18F8 /* Assets.xcassets */,
+			);
+			sourceTree = "<group>";
+		};
+		674B49EB2FC2F44C004A18D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				674B49EA2FC2F44C004A18D7 /* RupeeFlow.app */,
+				67174DD82FC36DB5002232BF /* RupeeFlowTests.xctest */,
+				67174DE52FC3710D002232BF /* RupeeFlowWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		674B49FB2FC2F56C004A18D7 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				674B49FA2FC2F56C004A18D7 /* ParseSMSIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		674B49FE2FC2F56C004A18D7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				674B49FC2FC2F56C004A18D7 /* Investment.swift */,
+				674B49FD2FC2F56C004A18D7 /* Transaction.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		674B4A002FC2F56C004A18D7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				674B49FF2FC2F56C004A18D7 /* SMSParser.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		674B4A062FC2F56C004A18D7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				674B4A012FC2F56C004A18D7 /* DashboardView.swift */,
+				674B4A022FC2F56C004A18D7 /* InvestmentTrackerView.swift */,
+				674B4A032FC2F56C004A18D7 /* ShortcutsSetupView.swift */,
+				674B4A042FC2F56C004A18D7 /* Theme.swift */,
+				674B4A052FC2F56C004A18D7 /* TransactionListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		67174DD72FC36DB5002232BF /* RupeeFlowTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 67174DDE2FC36DB5002232BF /* Build configuration list for PBXNativeTarget "RupeeFlowTests" */;
+			buildPhases = (
+				67174DD42FC36DB5002232BF /* Sources */,
+				67174DD52FC36DB5002232BF /* Frameworks */,
+				67174DD62FC36DB5002232BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				67174DDD2FC36DB5002232BF /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				67174DD92FC36DB5002232BF /* RupeeFlowTests */,
+			);
+			name = RupeeFlowTests;
+			packageProductDependencies = (
+			);
+			productName = RupeeFlowTests;
+			productReference = 67174DD82FC36DB5002232BF /* RupeeFlowTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		67174DE42FC3710D002232BF /* RupeeFlowWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 67174DFD2FC3710E002232BF /* Build configuration list for PBXNativeTarget "RupeeFlowWidgetExtension" */;
+			buildPhases = (
+				67174DE12FC3710D002232BF /* Sources */,
+				67174DE22FC3710D002232BF /* Frameworks */,
+				67174DE32FC3710D002232BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				67174DEB2FC3710D002232BF /* RupeeFlowWidget */,
+			);
+			name = RupeeFlowWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = RupeeFlowWidgetExtension;
+			productReference = 67174DE52FC3710D002232BF /* RupeeFlowWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		674B49E92FC2F44C004A18D7 /* RupeeFlow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 674B49F72FC2F44D004A18D7 /* Build configuration list for PBXNativeTarget "RupeeFlow" */;
+			buildPhases = (
+				674B49E62FC2F44C004A18D7 /* Sources */,
+				674B49E72FC2F44C004A18D7 /* Frameworks */,
+				674B49E82FC2F44C004A18D7 /* Resources */,
+				67174E002FC3710E002232BF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				67174DFA2FC3710E002232BF /* PBXTargetDependency */,
+			);
+			name = RupeeFlow;
+			packageProductDependencies = (
+			);
+			productName = RupeeFlow;
+			productReference = 674B49EA2FC2F44C004A18D7 /* RupeeFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		674B49E22FC2F44C004A18D7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					67174DD72FC36DB5002232BF = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 674B49E92FC2F44C004A18D7;
+					};
+					67174DE42FC3710D002232BF = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					674B49E92FC2F44C004A18D7 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 674B49E52FC2F44C004A18D7 /* Build configuration list for PBXProject "RupeeFlow" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 674B49E12FC2F44C004A18D7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 674B49EB2FC2F44C004A18D7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				674B49E92FC2F44C004A18D7 /* RupeeFlow */,
+				67174DD72FC36DB5002232BF /* RupeeFlowTests */,
+				67174DE42FC3710D002232BF /* RupeeFlowWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		67174DD62FC36DB5002232BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		67174DE32FC3710D002232BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		674B49E82FC2F44C004A18D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				674B4A162FC2F589004A18F8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		67174DD42FC36DB5002232BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		67174DE12FC3710D002232BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		674B49E62FC2F44C004A18D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				674B4A072FC2F56C004A18D7 /* InvestmentTrackerView.swift in Sources */,
+				674B4A082FC2F56C004A18D7 /* ParseSMSIntent.swift in Sources */,
+				674B4A092FC2F56C004A18D7 /* SMSParser.swift in Sources */,
+				674B4A112FC2F579004A18D7 /* RupeeFlowApp.swift in Sources */,
+				674B4A0A2FC2F56C004A18D7 /* ShortcutsSetupView.swift in Sources */,
+				674B4A0B2FC2F56C004A18D7 /* Investment.swift in Sources */,
+				674B4A0C2FC2F56C004A18D7 /* DashboardView.swift in Sources */,
+				674B4A0D2FC2F56C004A18D7 /* Transaction.swift in Sources */,
+				674B4A0E2FC2F56C004A18D7 /* TransactionListView.swift in Sources */,
+				674B4A0F2FC2F56C004A18D7 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		67174DDD2FC36DB5002232BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 674B49E92FC2F44C004A18D7 /* RupeeFlow */;
+			targetProxy = 67174DDC2FC36DB5002232BF /* PBXContainerItemProxy */;
+		};
+		67174DFA2FC3710E002232BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 67174DE42FC3710D002232BF /* RupeeFlowWidgetExtension */;
+			targetProxy = 67174DF92FC3710E002232BF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		67174DDF2FC36DB5002232BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUYHF2A5RP;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = personal.RupeeFlowTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RupeeFlow.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RupeeFlow";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		67174DE02FC36DB5002232BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUYHF2A5RP;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = personal.RupeeFlowTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RupeeFlow.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RupeeFlow";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		67174DFE2FC3710E002232BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUYHF2A5RP;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RupeeFlowWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RupeeFlowWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = personal.RupeeFlow.RupeeFlowWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		67174DFF2FC3710E002232BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUYHF2A5RP;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RupeeFlowWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RupeeFlowWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = personal.RupeeFlow.RupeeFlowWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		674B49F52FC2F44D004A18D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		674B49F62FC2F44D004A18D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		674B49F82FC2F44D004A18D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUYHF2A5RP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = personal.RupeeFlow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		674B49F92FC2F44D004A18D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUYHF2A5RP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = personal.RupeeFlow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		67174DDE2FC36DB5002232BF /* Build configuration list for PBXNativeTarget "RupeeFlowTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67174DDF2FC36DB5002232BF /* Debug */,
+				67174DE02FC36DB5002232BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		67174DFD2FC3710E002232BF /* Build configuration list for PBXNativeTarget "RupeeFlowWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67174DFE2FC3710E002232BF /* Debug */,
+				67174DFF2FC3710E002232BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		674B49E52FC2F44C004A18D7 /* Build configuration list for PBXProject "RupeeFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				674B49F52FC2F44D004A18D7 /* Debug */,
+				674B49F62FC2F44D004A18D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		674B49F72FC2F44D004A18D7 /* Build configuration list for PBXNativeTarget "RupeeFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				674B49F82FC2F44D004A18D7 /* Debug */,
+				674B49F92FC2F44D004A18D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 674B49E22FC2F44C004A18D7 /* Project object */;
+}

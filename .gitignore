@@ -1,0 +1,31 @@
+# Xcode / Swift
+# Build artifacts
+build/
+DerivedData/
+build_derived/
+build_sim/
+*.log
+
+# Personal settings / User data
+*.xcuserstate
+xcuserdata/
+
+# Package managers
+.swiftpm/
+.build/
+Packages/
+Package.resolved
+
+# Security / Secrets
+.env
+.env.*
+.netrc
+.git-credentials
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Crash logs
+*.crash
